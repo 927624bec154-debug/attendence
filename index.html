@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Attendance System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Class Attendance System</h1>
+        
+        <div class="input-section">
+            <input type="number" id="rollInput" placeholder="Enter Roll Number" autofocus>
+            <p class="hint">Press Enter to mark as Present</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box present-stat">
+                <span id="presentCount">0</span>
+                <p>Present</p>
+            </div>
+            <div class="stat-box absent-stat">
+                <span id="absentCount">0</span>
+                <p>Absent</p>
+            </div>
+            <div class="stat-box total-stat">
+                <span id="totalCount">0</span>
+                <p>Total</p>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="resetBtn" class="btn reset-btn">Reset All</button>
+            <button id="exportBtn" class="btn export-btn">Export Report</button>
+        </div>
+
+        <div class="attendance-section">
+            <div class="column">
+                <h2 class="present-title">Present</h2>
+                <div id="presentList" class="student-list"></div>
+            </div>
+            <div class="column">
+                <h2 class="absent-title">Absent</h2>
+                <div id="absentList" class="student-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
